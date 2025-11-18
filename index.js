@@ -1,6 +1,6 @@
 //common js mpodule sysstem
 const jsonServer=require('json-server')
-const server=jsonServer.create // to buit lt mini server
+const server=jsonServer.create() // to buit lt mini server
 const middleWares=jsonServer.defaults //midleware return by json server
 
 const route=jsonServer.router("db.json")  //data path
